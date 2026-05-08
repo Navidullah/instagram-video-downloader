@@ -13,5 +13,5 @@ This API is deployed on Render and ready to use.
 pip install -r requirements.txt
 
 # Run the API
-uvicorn app.main:app --reload --port 3001
+uvicorn main:app --reload --port 3001
 ```
